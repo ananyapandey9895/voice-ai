@@ -8,7 +8,7 @@ A project built as part of the **Sarvam AI Year-End Hackathon 2026**.
 - **Event:** Sarvam AI Year-End Hackathon 2026
 - **Track:** [Track Name]
 - **Project Name:** Voice AI
-- **Team Name:** [Team Name]
+- **Team Name:** PartTimeHumans
 
 ## Overview
 
